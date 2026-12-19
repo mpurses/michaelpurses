@@ -1,20 +1,15 @@
 @charset "UTF-8";
-@import url("https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,900");
 * {
   box-sizing: border-box;
   -webkit-font-smoothing: antialiased
 }
-
-/* Font from Google fonts */
-
-/* Color palette */
 
 /* basic stylings ------------------------------------------ */
 
 body, html {
   height: 100%;
   background: #222222;
-  font-family: "Source Sans Pro", sans-serif;
+  font-family: "Roboto", sans-serif;
 }
 
 .container {
@@ -689,7 +684,7 @@ input:focus~.highlight_half {
   background-color: #00703f;
   color: #fafafa;
   text-transform: uppercase;
-  font-family: "Source Sans Pro", sans-serif;
+  font-family: "Roboto", sans-serif;
   padding: 0 20px;
   border-radius: 20px;
   font-weight: 900;

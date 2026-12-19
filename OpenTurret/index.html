@@ -2,116 +2,44 @@
 <html lang="en">
 
 <head>
-	<link rel="preload" as="font" href="../fonts/emmylou_signature_normal-webfont.woff2" type="font/woff2"
-		crossorigin="anonymous">
-	<link rel="preload" as="font" href="../fonts/emmylou_signature_normal-webfont.woff" type="font/woff2"
-		crossorigin="anonymous">
-	<Style>
-		@font-face {
-			font-family: 'emmylou_signaturenormal';
-			src: url('../fonts/emmylou_signature_normal-webfont.woff2') format('woff2'),
-				url('../fonts/emmylou_signature_normal-webfont.woff') format('woff');
-			font-weight: normal;
-			font-style: normal;
-			font-display: block;
-		}
-
-		@font-face {
-			font-family: 'open_sanslight';
-			src: url('../fonts/opensans-light-webfont.woff2') format('woff2'),
-				url('../fonts/opensans-light-webfont.woff') format('woff');
-			font-weight: normal;
-			font-style: normal;
-			font-display: block;
-		}
-	</Style>
 	<meta charset="utf-8">
-	<title>Michael Purses</title>
-	<!--<link rel="stylesheet" type="text/css" href="fonts/stylesheet.css">-->
-	<link rel="stylesheet" type="text/css" href="../css/styles.css">
-	<link rel="stylesheet" type="text/css" href="styles.css">
-	<meta name="description" content="Mechanical Engineering. Coding. Woodworking.">
-	<meta property="og:url" content="index.html">
-	<meta property="og:title" content="Michael Purses' projects">
-	<meta property="og:description" content="Mechanical Engineering. Coding. Woodworking.">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="apple-touch-icon" sizes="180x180" href="../img/apple-touch-icon.png">
+	<title>Open Turret | Michael Purses</title>
+	<meta name="description" content="Open Turret: a human-detecting Nerf firing machine.">
+	<link rel="canonical" href="https://www.michaelpurses.com/OpenTurret/">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://www.michaelpurses.com/OpenTurret/">
+	<meta property="og:title" content="Open Turret | Michael Purses">
+	<meta property="og:description" content="Open Turret: a human-detecting Nerf firing machine.">
+	<meta property="og:image" content="https://www.michaelpurses.com/img/mjp.jpg">
 	<link rel="icon" type="image/png" sizes="32x32" href="../img/favicon-32x32.png">
 	<link rel="icon" type="image/png" sizes="16x16" href="../img/favicon-16x16.png">
-	<!-- 123 -->
-	<link rel="manifest" href="../site.html">
-	<!-- Global site tag (gtag.js) - Google Analytics -->
+	<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+	<link rel="preload" as="font" type="font/woff2" href="../fonts/emmylou_signature_normal-webfont.woff2" crossorigin>
+	<link rel="stylesheet" href="../css/site.css">
+	<link rel="stylesheet" href="turret.css">
 	<script async src="https://www.googletagmanager.com/gtag/js?id=G-7VK5DRYW8C"></script>
-	<script>
-		window.dataLayer = window.dataLayer || [];
-		function gtag() { dataLayer.push(arguments); }
-		gtag('js', new Date());
-
-		gtag('config', 'G-7VK5DRYW8C');
-	</script>
+	<script defer src="../js/site.js"></script>
 </head>
 
 <body>
-	<header class="header">
-		<div class="col-1000">
-			<div class="top">
-				<h1 class="logo">
-					<span class="heading">Michael Purses</span>
-					<span class="title" id="title" style="font-size: large"> </span>
-				</h1>
-			</div>
-			<div class="content">
-				<p class="description">
-					Open Turret: Human Detecting Nerf Firing Machine
-				</p>
-			</div>
-		</div>
+	<header class="header wrap">
+		<h1 class="logo"><a href="../"><span>Michael Purses</span></a></h1>
+		<p class="tagline">Open Turret: Human Detecting Nerf Firing Machine</p>
 	</header>
 
+	<main class="COMINGSOON">
+		<a class="cybr-btn" href="../">
+			Coming Soon...<span aria-hidden="true">_</span>
+			<span aria-hidden="true" class="cybr-btn__glitch">Get Ready to Run_</span>
+			<span aria-hidden="true" class="cybr-btn__tag">R25</span>
+		</a>
+	</main>
 
-	<div class="COMINGSOON">
-		<a href="https://www.michaelpurses.com">
-		<button class="cybr-btn">
-				Coming Soon...<span aria-hidden>_</span>
-				<span aria-hidden class="cybr-btn__glitch">Get Ready to Run_</span>
-				<span aria-hidden class="cybr-btn__tag">R25</span>
-		</button>
-	</a>
-	</div>
-
-	<footer class="footer">
-		<div class="col-900">
-			<div class="copyright">&copy;2021 Michael Purses - <a style="color: inherit;"
-					href="https://www.gdprprivacypolicy.net/live.php?token=dl3NxXmssEs17mkynJI4KtL6ifeJFKPq"
-					target="_blank" rel="noreferrer">Privacy</a></div>
-			<!--&copy;2020 Michael Purses, Template by <a style="color: inherit;" href="https://onepagelove.com/maketheweb" target="_blank" rel="noreferrer">MakeTheWeb</a>-->
-			<ul class="menu">
-				<!--<li class="item"><a href="https://www.gdprprivacypolicy.net/live.php?token=dl3NxXmssEs17mkynJI4KtL6ifeJFKPq" target="_blank" rel="noreferrer">Privacy</a></li>-->
-				<li class="item"><a href="https://www.michaelpurses.com/donate" rel="noreferrer">Support my open source
-						projects</a></li>
-			</ul>
-		</div>
+	<footer class="footer wrap">
+		<span>&copy; Michael Purses</span>
+		<a class="link" href="../donate/">Support my open source projects</a>
 	</footer>
-	<script>
-		//document.getElementById("title").innerText = window.location.hostname;
-		//document.title = window.location.hostname;
-		document.querySelectorAll('.mailto').forEach(element => {
-			element.addEventListener('click', function () {
-				window.open('https://github.com/mpurses', '_blank');
-			});
-		});
-		document.querySelectorAll('.mailto-telegram').forEach(element => {
-			element.addEventListener('click', function () {
-				window.open('https://t.me/mpurses', '_blank');
-			});
-		});
-		setTimeout(() => {
-			document.querySelector('.heading').classList.add('animate')
-		}, 500)
-	</script>
-	<script src="js/vanilla-tilt.min.js"></script>
 </body>
-
-
 
 </html>
